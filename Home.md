@@ -1,1 +1,0 @@
-![Facsimile](https://raw.githubusercontent.com/cthiebaud/ciaccona/main/images/bach_chaconne_first_page_manuscript_facsimile.webp)
